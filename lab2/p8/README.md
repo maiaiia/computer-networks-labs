@@ -1,0 +1,2 @@
+# Task
+Build a server that facilitates a peer-to-peer (P2P) file-sharing network. The server maintains a directory of files and connected peers. Clients can request files, and the server connects them to peers that have the requested files. Data transfers happens over TCP.

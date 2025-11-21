@@ -1,0 +1,2 @@
+# Task
+Define a simple structure (e.g., a Person object with firstname, lastname, gender  and age). The client sends this structure to the server. The server increments the age and sends the updated structure back.
